@@ -7,7 +7,7 @@ Sends only the streaming sites you choose to your Smart DNS service (Getflix, Sm
 [`groups.json`](groups.json) is the list of streaming sites and their domains that DNS Switcher uses. The app can check it for updates:
 
 1. In DNS Switcher, open the panel, then **⋯ → Update site list…**
-2. Paste this address and click **Check**:
+2. The address is filled in for you; click **Check**:
 
    ```
    https://raw.githubusercontent.com/jewangyu/dns-switcher/main/groups.json
