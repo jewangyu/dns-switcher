@@ -29,5 +29,8 @@ An array of site groups:
 
 - `Related` (optional): sections of [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) that belong to this site. New addresses there are added automatically.
 - `Skip` (optional): addresses in those sections that are left out on purpose.
+- `Test` (optional): addresses the app checks first to see whether your Smart DNS service reroutes the site.
+- `Region` (optional): the heading the site appears under in the app.
+- `Off` (optional): `true` means the site starts switched off.
 
 Anything that doesn't pass these checks is ignored.
